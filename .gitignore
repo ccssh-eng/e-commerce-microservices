@@ -39,3 +39,5 @@ mongodb/mongodb-secret.yaml
 .env
 .env.*
 
+
+node_modules/
