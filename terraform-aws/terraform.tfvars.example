@@ -1,0 +1,4 @@
+aws_region   = "eu-west-3"
+project_name = "e-commerce-microservices"
+environment  = "dev"
+
